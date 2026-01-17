@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    /* Gradient background is essential for glass visibility */
+    background: linear-gradient(135deg, #f0f4ff 0%, #f8fafc 50%, #fdf2ff 100%);
+    @apply antialiased min-h-screen;
+  }
+}
+
+@layer components {
+  .glass-card {
+    /* More transparency + stronger blur + white border glow */
+    @apply bg-white/40 backdrop-blur-2xl border border-white/60 shadow-[0_20px_50px_rgba(0,0,0,0.05)];
+  }
+  
+  .premium-shadow {
+    box-shadow: 0 10px 40px -10px rgba(0,0,0,0.1);
+  }
+}
